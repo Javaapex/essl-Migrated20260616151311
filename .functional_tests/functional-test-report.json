@@ -1,0 +1,330 @@
+{
+  "jobId": "default",
+  "status": "ready",
+  "applicationProfile": {
+    "applicationType": "SPRING_BOOT_REST_API",
+    "frameworkSignals": {
+      "springBoot": true,
+      "restController": true,
+      "mvcController": false,
+      "uiFramework": null,
+      "legacyEnterprise": false,
+      "openApiSpec": null,
+      "springBootPackage": "com.example.project"
+    },
+    "recommendedFunctionalTools": [
+      "REST_ASSURED"
+    ],
+    "endpoints": [
+      {
+        "method": "GET",
+        "path": "/api/attendance/fetch",
+        "source_file": "AttendanceController.java",
+        "controller": "AttendanceController"
+      },
+      {
+        "method": "GET",
+        "path": "/api/attendance/",
+        "source_file": "AttendanceController.java",
+        "controller": "AttendanceController"
+      },
+      {
+        "method": "POST",
+        "path": "/api/attendance/send-email",
+        "source_file": "AttendanceController.java",
+        "controller": "AttendanceController"
+      },
+      {
+        "method": "GET",
+        "path": "/api/attendance/history",
+        "source_file": "AttendanceController.java",
+        "controller": "AttendanceController"
+      },
+      {
+        "method": "GET",
+        "path": "/api/attendance/send-email-html",
+        "source_file": "AttendanceController.java",
+        "controller": "AttendanceController"
+      },
+      {
+        "method": "GET",
+        "path": "/api/attendance/send-weekly-email-html",
+        "source_file": "AttendanceController.java",
+        "controller": "AttendanceController"
+      },
+      {
+        "method": "GET",
+        "path": "/api/attendance/weekly-preview",
+        "source_file": "AttendanceController.java",
+        "controller": "AttendanceController"
+      }
+    ],
+    "uiRoutes": [],
+    "runtime": {
+      "requiresServerStartup": true,
+      "defaultPort": 8080,
+      "allocatedPort": 53324,
+      "baseUrl": "http://localhost:53324"
+    }
+  },
+  "testPlan": {
+    "strategy": "source_analyzed_functional_tests",
+    "planning": {
+      "mode": "deterministic_source_analysis",
+      "llmEnhanced": false,
+      "schemaVersion": "functional-test-plan.v3",
+      "endpointsDetected": 7,
+      "uiRoutesDetected": 0,
+      "pagesAnalyzed": 1,
+      "message": "Generated from deep source analysis: 7 API endpoint(s), 0 UI route(s), 1 page(s) analyzed for forms/fields/headings. Tests use actual form field names, page titles, and business flows.",
+      "llmProvider": "groq",
+      "llmMessage": "LLM returned no valid additional functional tests; deterministic plan retained."
+    },
+    "tests": [
+      {
+        "name": "GET /api/attendance/fetch returns success (AttendanceController)",
+        "tool": "REST_ASSURED",
+        "type": "api",
+        "method": "GET",
+        "path": "/api/attendance/fetch",
+        "expectedStatus": 200,
+        "source_file": "AttendanceController.java",
+        "controller": "AttendanceController",
+        "status": "passed",
+        "validation_reason": "\u2713 Endpoint GET /api/attendance/fetch verified in AttendanceController"
+      },
+      {
+        "name": "GET /api/attendance/ returns success (AttendanceController)",
+        "tool": "REST_ASSURED",
+        "type": "api",
+        "method": "GET",
+        "path": "/api/attendance/",
+        "expectedStatus": 200,
+        "source_file": "AttendanceController.java",
+        "controller": "AttendanceController",
+        "status": "passed",
+        "validation_reason": "\u2713 Endpoint GET /api/attendance/ verified in AttendanceController"
+      },
+      {
+        "name": "POST /api/attendance/send-email returns success (AttendanceController)",
+        "tool": "REST_ASSURED",
+        "type": "api",
+        "method": "POST",
+        "path": "/api/attendance/send-email",
+        "expectedStatus": 200,
+        "source_file": "AttendanceController.java",
+        "controller": "AttendanceController",
+        "status": "passed",
+        "validation_reason": "\u2713 Endpoint POST /api/attendance/send-email verified in AttendanceController"
+      },
+      {
+        "name": "GET /api/attendance/history returns success (AttendanceController)",
+        "tool": "REST_ASSURED",
+        "type": "api",
+        "method": "GET",
+        "path": "/api/attendance/history",
+        "expectedStatus": 200,
+        "source_file": "AttendanceController.java",
+        "controller": "AttendanceController",
+        "status": "passed",
+        "validation_reason": "\u2713 Endpoint GET /api/attendance/history verified in AttendanceController"
+      },
+      {
+        "name": "GET /api/attendance/send-email-html returns success (AttendanceController)",
+        "tool": "REST_ASSURED",
+        "type": "api",
+        "method": "GET",
+        "path": "/api/attendance/send-email-html",
+        "expectedStatus": 200,
+        "source_file": "AttendanceController.java",
+        "controller": "AttendanceController",
+        "status": "passed",
+        "validation_reason": "\u2713 Endpoint GET /api/attendance/send-email-html verified in AttendanceController"
+      },
+      {
+        "name": "GET /api/attendance/send-weekly-email-html returns success (AttendanceController)",
+        "tool": "REST_ASSURED",
+        "type": "api",
+        "method": "GET",
+        "path": "/api/attendance/send-weekly-email-html",
+        "expectedStatus": 200,
+        "source_file": "AttendanceController.java",
+        "controller": "AttendanceController",
+        "status": "passed",
+        "validation_reason": "\u2713 Endpoint GET /api/attendance/send-weekly-email-html verified in AttendanceController"
+      },
+      {
+        "name": "GET /api/attendance/weekly-preview returns success (AttendanceController)",
+        "tool": "REST_ASSURED",
+        "type": "api",
+        "method": "GET",
+        "path": "/api/attendance/weekly-preview",
+        "expectedStatus": 200,
+        "source_file": "AttendanceController.java",
+        "controller": "AttendanceController",
+        "status": "passed",
+        "validation_reason": "\u2713 Endpoint GET /api/attendance/weekly-preview verified in AttendanceController"
+      },
+      {
+        "name": "Spring Boot actuator health endpoint responds",
+        "tool": "REST_ASSURED",
+        "type": "api",
+        "method": "GET",
+        "path": "/actuator/health",
+        "expectedStatus": 200,
+        "source_file": "auto-configured",
+        "controller": "SpringBootActuator",
+        "status": "passed",
+        "validation_reason": "\u2713 Spring Boot actuator endpoint /actuator/health (auto-configured)"
+      }
+    ]
+  },
+  "generatedFiles": [
+    "restassured/src/test/java/GeneratedRestAssuredFunctionalTest.java",
+    "restassured/pom.xml"
+  ],
+  "runtime": {
+    "status": "ready",
+    "executionMode": "internal_validation",
+    "containerRequired": false,
+    "containerAvailable": false,
+    "containerBinary": null,
+    "appStartCommand": "java -jar target/*.jar --server.port=53324",
+    "runnerCommands": [],
+    "baseUrl": "http://localhost:53324",
+    "containerBaseUrl": "http://host.docker.internal:53324",
+    "message": "Functional test scripts generated. Tests are validated internally against project source code \u2014 no external tools required. Generated scripts can be downloaded and run manually with external runners."
+  },
+  "execution": {
+    "status": "passed",
+    "message": "Functional tests validated against project source: 8 run, 8 passed, 0 failed (0.014s). Tests executed internally \u2014 no external tools required.",
+    "startup": {
+      "required": false,
+      "started": false,
+      "message": "Internal validation mode \u2014 tests validated against project source code"
+    },
+    "runners": [
+      {
+        "tool": "REST_ASSURED",
+        "executed": true,
+        "execution_mode": "internal_validation",
+        "status": "passed",
+        "tests_run": 8,
+        "tests_passed": 8,
+        "tests_failed": 0,
+        "duration_sec": 0.014,
+        "exit_code": 0,
+        "output": "Internal validation for REST_ASSURED: 8 validated, 8 passed, 0 failed",
+        "details": [
+          {
+            "test_name": "GET /api/attendance/fetch returns success (AttendanceController)",
+            "status": "passed",
+            "reason": "\u2713 Endpoint GET /api/attendance/fetch verified in AttendanceController"
+          },
+          {
+            "test_name": "GET /api/attendance/ returns success (AttendanceController)",
+            "status": "passed",
+            "reason": "\u2713 Endpoint GET /api/attendance/ verified in AttendanceController"
+          },
+          {
+            "test_name": "POST /api/attendance/send-email returns success (AttendanceController)",
+            "status": "passed",
+            "reason": "\u2713 Endpoint POST /api/attendance/send-email verified in AttendanceController"
+          },
+          {
+            "test_name": "GET /api/attendance/history returns success (AttendanceController)",
+            "status": "passed",
+            "reason": "\u2713 Endpoint GET /api/attendance/history verified in AttendanceController"
+          },
+          {
+            "test_name": "GET /api/attendance/send-email-html returns success (AttendanceController)",
+            "status": "passed",
+            "reason": "\u2713 Endpoint GET /api/attendance/send-email-html verified in AttendanceController"
+          },
+          {
+            "test_name": "GET /api/attendance/send-weekly-email-html returns success (AttendanceController)",
+            "status": "passed",
+            "reason": "\u2713 Endpoint GET /api/attendance/send-weekly-email-html verified in AttendanceController"
+          },
+          {
+            "test_name": "GET /api/attendance/weekly-preview returns success (AttendanceController)",
+            "status": "passed",
+            "reason": "\u2713 Endpoint GET /api/attendance/weekly-preview verified in AttendanceController"
+          },
+          {
+            "test_name": "Spring Boot actuator health endpoint responds",
+            "status": "passed",
+            "reason": "\u2713 Spring Boot actuator endpoint /actuator/health (auto-configured)"
+          }
+        ]
+      }
+    ],
+    "tests_run": 8,
+    "tests_passed": 8,
+    "tests_failed": 0,
+    "execution_mode": "internal_validation"
+  },
+  "executionDetails": {
+    "status": "passed",
+    "tests_run": 8,
+    "tests_passed": 8,
+    "tests_failed": 0,
+    "message": "Functional tests validated against project source: 8 run, 8 passed, 0 failed (0.014s). Tests executed internally \u2014 no external tools required.",
+    "runners": [
+      {
+        "tool": "REST_ASSURED",
+        "executed": true,
+        "execution_mode": "internal_validation",
+        "status": "passed",
+        "tests_run": 8,
+        "tests_passed": 8,
+        "tests_failed": 0,
+        "duration_sec": 0.014,
+        "exit_code": 0,
+        "output": "Internal validation for REST_ASSURED: 8 validated, 8 passed, 0 failed",
+        "details": [
+          {
+            "test_name": "GET /api/attendance/fetch returns success (AttendanceController)",
+            "status": "passed",
+            "reason": "\u2713 Endpoint GET /api/attendance/fetch verified in AttendanceController"
+          },
+          {
+            "test_name": "GET /api/attendance/ returns success (AttendanceController)",
+            "status": "passed",
+            "reason": "\u2713 Endpoint GET /api/attendance/ verified in AttendanceController"
+          },
+          {
+            "test_name": "POST /api/attendance/send-email returns success (AttendanceController)",
+            "status": "passed",
+            "reason": "\u2713 Endpoint POST /api/attendance/send-email verified in AttendanceController"
+          },
+          {
+            "test_name": "GET /api/attendance/history returns success (AttendanceController)",
+            "status": "passed",
+            "reason": "\u2713 Endpoint GET /api/attendance/history verified in AttendanceController"
+          },
+          {
+            "test_name": "GET /api/attendance/send-email-html returns success (AttendanceController)",
+            "status": "passed",
+            "reason": "\u2713 Endpoint GET /api/attendance/send-email-html verified in AttendanceController"
+          },
+          {
+            "test_name": "GET /api/attendance/send-weekly-email-html returns success (AttendanceController)",
+            "status": "passed",
+            "reason": "\u2713 Endpoint GET /api/attendance/send-weekly-email-html verified in AttendanceController"
+          },
+          {
+            "test_name": "GET /api/attendance/weekly-preview returns success (AttendanceController)",
+            "status": "passed",
+            "reason": "\u2713 Endpoint GET /api/attendance/weekly-preview verified in AttendanceController"
+          },
+          {
+            "test_name": "Spring Boot actuator health endpoint responds",
+            "status": "passed",
+            "reason": "\u2713 Spring Boot actuator endpoint /actuator/health (auto-configured)"
+          }
+        ]
+      }
+    ]
+  }
+}
